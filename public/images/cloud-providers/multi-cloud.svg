@@ -1,0 +1,120 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Multi-Cloud Gradient Background -->
+  <defs>
+    <linearGradient id="multiGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1929;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#multiGrad1)"/>
+  
+  <!-- Azure Cloud Section (Top Left) - Larger and more prominent -->
+  <g transform="translate(80, 40)">
+    <ellipse cx="80" cy="50" rx="75" ry="45" fill="#0078d4" opacity="0.7"/>
+    <ellipse cx="130" cy="50" rx="65" ry="40" fill="#50e6ff" opacity="0.6"/>
+    <ellipse cx="105" cy="30" rx="50" ry="30" fill="#0078d4" opacity="0.5"/>
+    <rect x="30" y="50" width="150" height="50" fill="#0078d4" opacity="0.5" rx="5"/>
+    <text x="105" y="85" text-anchor="middle" fill="#fff" font-size="18" font-weight="bold" filter="url(#glow)">AZURE</text>
+    <!-- Azure icon -->
+    <polygon points="105,20 115,30 95,30" fill="#50e6ff" opacity="0.9"/>
+  </g>
+  
+  <!-- AWS Cloud Section (Top Right) - Larger and more prominent -->
+  <g transform="translate(580, 60)">
+    <ellipse cx="80" cy="50" rx="75" ry="45" fill="#FF9900" opacity="0.8"/>
+    <ellipse cx="130" cy="50" rx="65" ry="40" fill="#EC7211" opacity="0.7"/>
+    <ellipse cx="105" cy="30" rx="50" ry="30" fill="#FF9900" opacity="0.6"/>
+    <rect x="30" y="50" width="150" height="50" fill="#FF9900" opacity="0.6" rx="5"/>
+    <text x="105" y="85" text-anchor="middle" fill="#232F3E" font-size="18" font-weight="bold" filter="url(#glow)">AWS</text>
+    <!-- AWS smile -->
+    <path d="M 85 70 Q 105 75 125 70" stroke="#232F3E" stroke-width="2" fill="none" opacity="0.8"/>
+  </g>
+  
+  <!-- GCP Cloud Section (Lower middle) - Larger and more colorful -->
+  <g transform="translate(250, 380)">
+    <ellipse cx="100" cy="50" rx="80" ry="45" fill="#4285F4" opacity="0.7"/>
+    <ellipse cx="150" cy="50" rx="70" ry="40" fill="#34A853" opacity="0.7"/>
+    <ellipse cx="125" cy="30" rx="55" ry="32" fill="#FBBC04" opacity="0.7"/>
+    <ellipse cx="85" cy="40" rx="45" ry="28" fill="#EA4335" opacity="0.6"/>
+    <rect x="40" y="50" width="170" height="55" fill="#4285F4" opacity="0.5" rx="5"/>
+    <text x="125" y="88" text-anchor="middle" fill="#fff" font-size="18" font-weight="bold" filter="url(#glow)">GOOGLE CLOUD</text>
+  </g>
+  
+  <!-- Central Hub - More prominent -->
+  <g transform="translate(325, 200)">
+    <circle cx="75" cy="75" r="70" fill="#6366f1" opacity="0.3"/>
+    <circle cx="75" cy="75" r="55" fill="#4f46e5" opacity="0.8"/>
+    <circle cx="75" cy="75" r="40" fill="#4338ca" opacity="0.9"/>
+    <text x="75" y="82" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">Multi-Cloud</text>
+    <text x="75" y="96" text-anchor="middle" fill="#e0e7ff" font-size="10">Hub</text>
+  </g>
+  
+  <!-- Connection Lines from Azure to Hub -->
+  <line x1="210" y1="95" x2="370" y2="240" stroke="#0078d4" stroke-width="5" opacity="0.7" stroke-linecap="round"/>
+  <circle cx="210" cy="95" r="10" fill="#50e6ff" opacity="0.9"/>
+  <circle cx="260" cy="140" r="7" fill="#0078d4" opacity="0.7"/>
+  <circle cx="310" cy="185" r="7" fill="#50e6ff" opacity="0.7"/>
+  
+  <!-- Connection Lines from AWS to Hub -->
+  <line x1="650" y1="115" x2="445" y2="240" stroke="#FF9900" stroke-width="5" opacity="0.7" stroke-linecap="round"/>
+  <circle cx="650" cy="115" r="10" fill="#FF9900" opacity="0.9"/>
+  <circle cx="580" cy="160" r="7" fill="#EC7211" opacity="0.7"/>
+  <circle cx="510" cy="205" r="7" fill="#FF9900" opacity="0.7"/>
+  
+  <!-- Connection Lines from GCP to Hub -->
+  <line x1="375" y1="415" x2="400" y2="310" stroke="#4285F4" stroke-width="5" opacity="0.7" stroke-linecap="round"/>
+  <circle cx="375" cy="415" r="10" fill="#34A853" opacity="0.9"/>
+  <circle cx="385" cy="380" r="7" fill="#FBBC04" opacity="0.7"/>
+  <circle cx="395" cy="345" r="7" fill="#4285F4" opacity="0.7"/>
+  
+  <!-- Additional connection: AWS to GCP -->
+  <line x1="630" y1="145" x2="420" y2="410" stroke="#EA4335" stroke-width="3" opacity="0.4" stroke-dasharray="10,5"/>
+  
+  <!-- Additional connection: Azure to GCP -->
+  <line x1="230" y1="120" x2="360" y2="400" stroke="#34A853" stroke-width="3" opacity="0.4" stroke-dasharray="10,5"/>
+  
+  <!-- Data Flow Circles - Background elements -->
+  <g opacity="0.3">
+    <circle cx="250" cy="180" r="25" fill="#0078d4"/>
+    <circle cx="520" cy="200" r="25" fill="#FF9900"/>
+    <circle cx="380" cy="330" r="25" fill="#34A853"/>
+    <circle cx="150" cy="280" r="30" fill="#4285F4"/>
+    <circle cx="600" cy="280" r="30" fill="#FBBC04"/>
+  </g>
+  
+  <!-- Network Mesh Pattern -->
+  <g opacity="0.15">
+    <line x1="100" y1="100" x2="700" y2="100" stroke="#667eea" stroke-width="1"/>
+    <line x1="100" y1="200" x2="700" y2="200" stroke="#667eea" stroke-width="1"/>
+    <line x1="100" y1="300" x2="700" y2="300" stroke="#667eea" stroke-width="1"/>
+    <line x1="100" y1="400" x2="700" y2="400" stroke="#667eea" stroke-width="1"/>
+    <line x1="200" y1="50" x2="200" y2="450" stroke="#667eea" stroke-width="1"/>
+    <line x1="400" y1="50" x2="400" y2="450" stroke="#667eea" stroke-width="1"/>
+    <line x1="600" y1="50" x2="600" y2="450" stroke="#667eea" stroke-width="1"/>
+  </g>
+  
+  <!-- Server Icons -->
+  <g transform="translate(50, 500)" opacity="0.4">
+    <rect x="0" y="0" width="60" height="80" rx="5" fill="#0078d4"/>
+    <rect x="5" y="10" width="50" height="10" fill="#50e6ff"/>
+    <rect x="5" y="25" width="50" height="10" fill="#50e6ff"/>
+    <rect x="5" y="40" width="50" height="10" fill="#50e6ff"/>
+  </g>
+  
+  <g transform="translate(680, 490)" opacity="0.4">
+    <rect x="0" y="0" width="60" height="80" rx="5" fill="#FF9900"/>
+    <rect x="5" y="10" width="50" height="10" fill="#EC7211"/>
+    <rect x="5" y="25" width="50" height="10" fill="#EC7211"/>
+    <rect x="5" y="40" width="50" height="10" fill="#EC7211"/>
+  </g>
+</svg>

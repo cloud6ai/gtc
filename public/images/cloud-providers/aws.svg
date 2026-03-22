@@ -1,0 +1,107 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- AWS Orange Gradient Background -->
+  <defs>
+    <linearGradient id="awsGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9900;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#EC7211;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#232F3E;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="awsGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9900;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#232F3E;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#awsGrad1)"/>
+  
+  <!-- Server Racks (EC2) -->
+  <g transform="translate(50, 150)">
+    <rect x="0" y="0" width="100" height="180" rx="8" fill="#232F3E" opacity="0.8"/>
+    <rect x="10" y="15" width="80" height="20" fill="#FF9900" opacity="0.9"/>
+    <rect x="10" y="45" width="80" height="20" fill="#FF9900" opacity="0.7"/>
+    <rect x="10" y="75" width="80" height="20" fill="#FF9900" opacity="0.9"/>
+    <rect x="10" y="105" width="80" height="20" fill="#FF9900" opacity="0.7"/>
+    <rect x="10" y="135" width="80" height="20" fill="#FF9900" opacity="0.9"/>
+    <!-- Server lights -->
+    <circle cx="25" cy="25" r="3" fill="#00ff00"/>
+    <circle cx="35" cy="25" r="3" fill="#00ff00"/>
+    <circle cx="25" cy="85" r="3" fill="#00ff00"/>
+    <circle cx="35" cy="85" r="3" fill="#00ff00"/>
+  </g>
+  
+  <g transform="translate(170, 180)">
+    <rect x="0" y="0" width="100" height="180" rx="8" fill="#232F3E" opacity="0.8"/>
+    <rect x="10" y="15" width="80" height="20" fill="#EC7211" opacity="0.9"/>
+    <rect x="10" y="45" width="80" height="20" fill="#EC7211" opacity="0.7"/>
+    <rect x="10" y="75" width="80" height="20" fill="#EC7211" opacity="0.9"/>
+    <rect x="10" y="105" width="80" height="20" fill="#EC7211" opacity="0.7"/>
+    <rect x="10" y="135" width="80" height="20" fill="#EC7211" opacity="0.9"/>
+    <circle cx="25" cy="25" r="3" fill="#00ff00"/>
+    <circle cx="35" cy="25" r="3" fill="#00ff00"/>
+  </g>
+  
+  <g transform="translate(290, 160)">
+    <rect x="0" y="0" width="100" height="180" rx="8" fill="#232F3E" opacity="0.8"/>
+    <rect x="10" y="15" width="80" height="20" fill="#FF9900" opacity="0.9"/>
+    <rect x="10" y="45" width="80" height="20" fill="#FF9900" opacity="0.7"/>
+    <rect x="10" y="75" width="80" height="20" fill="#FF9900" opacity="0.9"/>
+    <rect x="10" y="105" width="80" height="20" fill="#FF9900" opacity="0.7"/>
+    <rect x="10" y="135" width="80" height="20" fill="#FF9900" opacity="0.9"/>
+    <circle cx="25" cy="25" r="3" fill="#00ff00"/>
+    <circle cx="35" cy="25" r="3" fill="#00ff00"/>
+    <circle cx="25" cy="85" r="3" fill="#00ff00"/>
+  </g>
+  
+  <!-- Lambda Function Nodes -->
+  <g transform="translate(450, 200)">
+    <polygon points="50,0 90,25 90,75 50,100 10,75 10,25" fill="#FF9900" opacity="0.8"/>
+    <text x="50" y="55" text-anchor="middle" fill="#232F3E" font-size="16" font-weight="bold">λ</text>
+  </g>
+  
+  <g transform="translate(550, 250)">
+    <polygon points="50,0 90,25 90,75 50,100 10,75 10,25" fill="#EC7211" opacity="0.8"/>
+    <text x="50" y="55" text-anchor="middle" fill="#232F3E" font-size="16" font-weight="bold">λ</text>
+  </g>
+  
+  <g transform="translate(650, 220)">
+    <polygon points="50,0 90,25 90,75 50,100 10,75 10,25" fill="#FF9900" opacity="0.8"/>
+    <text x="50" y="55" text-anchor="middle" fill="#232F3E" font-size="16" font-weight="bold">λ</text>
+  </g>
+  
+  <!-- Connection Network -->
+  <line x1="100" y1="250" x2="500" y2="250" stroke="#FF9900" stroke-width="3" opacity="0.4"/>
+  <line x1="220" y1="270" x2="550" y2="300" stroke="#FF9900" stroke-width="3" opacity="0.4"/>
+  <line x1="340" y1="260" x2="600" y2="300" stroke="#FF9900" stroke-width="3" opacity="0.4"/>
+  <line x1="500" y1="250" x2="700" y2="270" stroke="#FF9900" stroke-width="3" opacity="0.4"/>
+  
+  <!-- S3 Storage Buckets -->
+  <g transform="translate(100, 420)">
+    <ellipse cx="50" cy="10" rx="50" ry="15" fill="#FF9900" opacity="0.8"/>
+    <rect x="0" y="10" width="100" height="60" fill="#EC7211" opacity="0.6"/>
+    <ellipse cx="50" cy="70" rx="50" ry="15" fill="#232F3E" opacity="0.6"/>
+    <text x="50" y="45" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">S3</text>
+  </g>
+  
+  <g transform="translate(240, 440)">
+    <ellipse cx="50" cy="10" rx="50" ry="15" fill="#EC7211" opacity="0.8"/>
+    <rect x="0" y="10" width="100" height="60" fill="#FF9900" opacity="0.6"/>
+    <ellipse cx="50" cy="70" rx="50" ry="15" fill="#232F3E" opacity="0.6"/>
+    <text x="50" y="45" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">S3</text>
+  </g>
+  
+  <!-- Cloud Pattern -->
+  <g transform="translate(500, 80)" opacity="0.3">
+    <ellipse cx="40" cy="30" rx="40" ry="25" fill="#FF9900"/>
+    <ellipse cx="70" cy="30" rx="35" ry="25" fill="#FF9900"/>
+    <ellipse cx="55" cy="15" rx="30" ry="20" fill="#FF9900"/>
+    <rect x="0" y="30" width="110" height="25" fill="#FF9900"/>
+  </g>
+  
+  <g transform="translate(620, 450)" opacity="0.3">
+    <ellipse cx="40" cy="30" rx="40" ry="25" fill="#EC7211"/>
+    <ellipse cx="70" cy="30" rx="35" ry="25" fill="#EC7211"/>
+    <ellipse cx="55" cy="15" rx="30" ry="20" fill="#EC7211"/>
+    <rect x="0" y="30" width="110" height="25" fill="#EC7211"/>
+  </g>
+</svg>
